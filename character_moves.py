@@ -37,19 +37,21 @@ def move_rectangle():
     pass
 
 
-def move_diagonal_right():
+def move_diagonal_up():
+    for i in range(0, 400, 5):
+        draw_character(20+i, 50 +i*1.2)
     pass
 
 
-def move_diagonal_left():
+def move_diagonal_down():
     pass
 
 
 def move_triangle():
     print("move_triangle")
     move_bottom()
-    move_diagonal_right()
-    move_diagonal_left()
+    move_diagonal_up()
+    move_diagonal_down()
     pass
 
 def move_circle():
@@ -68,7 +70,7 @@ def draw_character(x: float, y: float):
 
 
 while(True):
-    move_rectangle()
+    # move_rectangle()
     move_triangle()
     move_circle()
 close_canvas()
