@@ -7,25 +7,21 @@ character= load_image('character.png')
 def move_top():
     for x in range(20, 780, 5):
         draw_character(x,550)
-    pass
 
 
 def move_right():
     for y in range(550, 50, -5):
         draw_character(780,y)
-    pass
 
 
 def move_bottom():
     for x in range(780, 20, -5):
         draw_character(x,50)
-    pass
 
 
 def move_left():
     for y in range(50, 550, 5):
         draw_character(20,y)
-    pass
 
 
 def move_rectangle():
@@ -34,19 +30,16 @@ def move_rectangle():
     move_right()
     move_bottom()
     move_left()
-    pass
 
 
 def move_diagonal_up():
     for i in range(0, 380, 5):
         draw_character(20+i, 50 +i*1.2)
-    pass
 
 
 def move_diagonal_down():
     for i in range(0, 380, 5):
         draw_character(400+i, 500 - i*1.2)
-    pass
 
 
 def move_triangle():
@@ -54,7 +47,6 @@ def move_triangle():
     move_bottom()
     move_diagonal_up()
     move_diagonal_down()
-    pass
 
 def move_circle():
     r=200
@@ -72,7 +64,7 @@ def draw_character(x: float, y: float):
 
 
 while(True):
-    # move_rectangle()
+    move_rectangle()
     move_triangle()
     move_circle()
 close_canvas()
