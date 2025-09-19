@@ -2,16 +2,11 @@ from pico2d import *
 
 open_canvas()
 
-grass = load_image('grass.png')
-character = load_image('character.png')
+character= load_image('character.png')
 
-
-def move_up():
-    for x in range(0, 800, 5):
-        clear_canvas_now()
-        grass.draw_now(400, 30)
-        character.draw_now(400, 90 + x)
-        delay(0.01)
+def move_top():
+    for x in range(0, 780, 5):
+        draw_character(x,550)
     pass
 
 
@@ -19,7 +14,7 @@ def move_right():
     pass
 
 
-def move_down():
+def move_bottom():
     pass
 
 
@@ -29,9 +24,9 @@ def move_left():
 
 def move_rectangle():
     print("move_rectangle")
-    move_up()
+    move_top()
     move_right()
-    move_down()
+    move_bottom()
     move_left()
     pass
 
@@ -42,7 +37,7 @@ def move_triangle():
 def move_circle():
     r=200
     print("move_circle")
-    for degree in range(0, 360):
+    for degree in range(0, 360,2):
         x=400 + r * math.cos(math.radians(degree))
         y=300 + r * math.sin(math.radians(degree))
         draw_character(x, y)
