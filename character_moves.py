@@ -36,8 +36,20 @@ def move_rectangle():
     move_left()
     pass
 
+
+def move_diagonal_right():
+    pass
+
+
+def move_diagonal_left():
+    pass
+
+
 def move_triangle():
     print("move_triangle")
+    move_bottom()
+    move_diagonal_right()
+    move_diagonal_left()
     pass
 
 def move_circle():
