@@ -2,6 +2,9 @@ from pico2d import *
 
 open_canvas()
 
+grass = load_image('grass.png')
+character = load_image('character.png')
+
 
 def move_rectangle():
     print("move_rectangle")
@@ -13,6 +16,9 @@ def move_triangle():
 
 def move_circle():
     print("move_circle")
+    clear_canvas_now()
+    character.draw_now(400,300)
+    delay(0.1)
     pass
 
 while(True):
