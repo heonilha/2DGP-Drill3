@@ -15,10 +15,14 @@ def move_triangle():
     pass
 
 def move_circle():
+    r=200
     print("move_circle")
-    clear_canvas_now()
-    character.draw_now(400,300)
-    delay(0.1)
+    for degree in range(0, 360):
+        x=400 + r * math.cos(math.radians(degree))
+        y=300 + r * math.sin(math.radians(degree))
+        clear_canvas_now()
+        character.draw_now(x, y)
+        delay(0.01)
     pass
 
 while(True):
