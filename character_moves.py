@@ -38,12 +38,14 @@ def move_rectangle():
 
 
 def move_diagonal_up():
-    for i in range(0, 400, 5):
+    for i in range(0, 380, 5):
         draw_character(20+i, 50 +i*1.2)
     pass
 
 
 def move_diagonal_down():
+    for i in range(0, 380, 5):
+        draw_character(400+i, 500 - i*1.2)
     pass
 
 
