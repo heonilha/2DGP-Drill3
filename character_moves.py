@@ -23,6 +23,8 @@ def move_bottom():
 
 
 def move_left():
+    for y in range(50, 550, 5):
+        draw_character(20,y)
     pass
 
 
