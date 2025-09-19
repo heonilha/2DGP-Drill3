@@ -6,8 +6,28 @@ grass = load_image('grass.png')
 character = load_image('character.png')
 
 
+def move_up():
+    pass
+
+
+def move_right():
+    pass
+
+
+def move_down():
+    pass
+
+
+def move_left():
+    pass
+
+
 def move_rectangle():
     print("move_rectangle")
+    move_up()
+    move_right()
+    move_down()
+    move_left()
     pass
 
 def move_triangle():
