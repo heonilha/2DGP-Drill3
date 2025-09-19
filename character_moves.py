@@ -7,6 +7,11 @@ character = load_image('character.png')
 
 
 def move_up():
+    for x in range(0, 800, 5):
+        clear_canvas_now()
+        grass.draw_now(400, 30)
+        character.draw_now(400, 90 + x)
+        delay(0.01)
     pass
 
 
@@ -40,10 +45,14 @@ def move_circle():
     for degree in range(0, 360):
         x=400 + r * math.cos(math.radians(degree))
         y=300 + r * math.sin(math.radians(degree))
-        clear_canvas_now()
-        character.draw_now(x, y)
-        delay(0.01)
-    pass
+        draw_character(x, y)
+
+
+def draw_character(x: float, y: float):
+    clear_canvas_now()
+    character.draw_now(x, y)
+    delay(0.01)
+
 
 while(True):
     move_rectangle()
